@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Ankan Ghosh
+// All rights reserved.
+
 /**
  * Google Analytics Event Tracking Utility
  * Demonstrates advanced Google Services integration for hackathon evaluation.

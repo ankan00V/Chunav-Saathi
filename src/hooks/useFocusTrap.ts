@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Ankan Ghosh
+// All rights reserved.
+
 import { useEffect, useRef } from 'react';
 
 export const useFocusTrap = (isActive: boolean) => {

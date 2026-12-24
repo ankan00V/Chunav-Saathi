@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Ankan Ghosh
+// All rights reserved.
+
 import { useState, useEffect, useMemo, useCallback } from 'react';
 import CountUp from './ui/CountUp';
 import ParticleField from './ui/ParticleField';

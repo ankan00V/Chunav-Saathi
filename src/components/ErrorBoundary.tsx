@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Ankan Ghosh
+// All rights reserved.
+
 import { Component } from "react";
 import type { ErrorInfo, ReactNode } from "react";
 

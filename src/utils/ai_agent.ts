@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Ankan Ghosh
+// All rights reserved.
+
 import OpenAI from "openai";
 import { GoogleGenerativeAI } from "@google/generative-ai";
 
